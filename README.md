@@ -16,29 +16,22 @@ I build full-stack products with AI inside them: React front ends, Fastify APIs,
 - **Software Developer Intern @ Home Ideas Technologies** (Mar – Aug 2026): frontend and backend work on web apps; converted to a full-time role
 - B.E. Computer Science & Engineering, Sri Krishna College of Technology, 2026 · Trichy, Tamil Nadu
 
-### 🤖 What I build with AI
+<img src="assets/cards/ai.svg" width="100%" alt="What I build with AI: LLM applications wired into Fastify and React with Redis caching; RAG that grounds answers in retrieved content; agentic AI that plans and calls tools; generative AI shipped as product features." />
 
-| Area | How I use it |
-|---|---|
-| **LLM applications** | Wiring AI APIs into Fastify back ends and chat-style React UIs, with caching so repeat questions stay fast and cheap |
-| **RAG** | Chunking source content, retrieving the most relevant pieces and grounding the model's answer in them instead of guessing |
-| **Agentic AI** | Letting the model plan steps and call tools (APIs, database lookups) in a loop until the task is done |
-| **Generative AI** | Natural-language Q&A, summaries and content generation as real product features, not demos |
+<br />
 
-### 🔧 Recent builds
+<div align="center">
 
-| Project | What it does | Built with |
-|---|---|---|
-| **AI Book Interaction Platform** | Ask natural-language questions about a book and get context-aware answers grounded in its content, in a chat-style reading interface | React.js · Fastify · SQL · Redis · LLM APIs · RAG |
-| **Team Management Application** | Task assignment, progress tracking and team workload management, with Redis caching on hot data | React.js · Fastify · SQL · Redis |
+<img src="assets/cards/ai-book.svg" width="49%" alt="AI Book Interaction Platform: ask questions about a book and get answers grounded in its content. React.js, Fastify, SQL, Redis, LLM APIs, RAG." />
+<img src="assets/cards/team.svg" width="49%" alt="Team Management App: task assignment, progress tracking and workload, with Redis caching. React.js, Fastify, SQL, Redis, REST APIs." />
 
-### ✨ More work
+<a href="https://github.com/sugavaneshwaran013/Software-Design-Pattern-SDP"><img src="assets/cards/fitness.svg" width="49%" alt="Fitness Tracking App: log workouts and follow progress on charts and a calendar. React, Redux, Chart.js, Spring Boot." /></a>
+<a href="https://github.com/sugavaneshwaran013/Pizza-Sales-Dashboard"><img src="assets/cards/pizza.svg" width="49%" alt="Pizza Sales Dashboard: Power BI report on revenue, orders and trends. Power BI, MS SQL Server, DAX." /></a>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**Fitness Tracking App**](https://github.com/sugavaneshwaran013/Software-Design-Pattern-SDP) | Log workouts and follow progress on charts and a calendar view | React · Redux · Chart.js · Spring Boot |
-| [**Pizza Sales Dashboard**](https://github.com/sugavaneshwaran013/Pizza-Sales-Dashboard) | Power BI report on revenue, orders, top categories and sizes, and monthly / weekly / daily trends | Power BI · MS SQL Server |
-| [**Employee Payroll & Attendance**](https://github.com/sugavaneshwaran013/Employee_Payroll_Management_ConsoleApp_Java) | Console app for employee records, daily attendance and payroll from days present | Java · MySQL · JDBC |
+<a href="https://github.com/sugavaneshwaran013/Employee_Payroll_Management_ConsoleApp_Java"><img src="assets/cards/payroll.svg" width="49%" alt="Employee Payroll System: Java console app for records, attendance and payroll. Java, MySQL, JDBC." /></a>
+<a href="https://www.linkedin.com/in/sugavaneshwaran-r"><img src="assets/cards/connect.svg" width="49%" alt="Open to connect: let's build with AI. LinkedIn or sugavaneshwaran03@gmail.com." /></a>
+
+</div>
 
 <br />
 
