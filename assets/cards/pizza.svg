@@ -1,15 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Pizza Sales Dashboard: Power BI report on revenue, orders, top categories and sizes, and monthly, weekly and daily trends.">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#151030"/></linearGradient><style>.d{font:16px 'Segoe UI',Inter,Arial,sans-serif;fill:#cbd5e1}.c{font:13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.m{font:12px 'JetBrains Mono',Consolas,monospace}</style></defs>
-<rect x="1" y="1" width="598" height="278" rx="16" fill="url(#b)" stroke="#fbbf24" stroke-opacity=".5"/>
-<rect x="1" y="1" width="598" height="5" rx="2.5" fill="#fbbf24"/>
-<text class="m" x="28" y="42" fill="#fbbf24" letter-spacing="2">DATA · BI</text>
-<text x="28" y="80" style="font:700 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Pizza Sales Dashboard</text>
-<text class="d" x="28" y="116">Power BI report on revenue, orders, top</text>
-<text class="d" x="28" y="140">categories and sizes, and monthly, weekly</text>
-<text class="d" x="28" y="164">and daily trends.</text>
-<rect x="28.0" y="196" width="79" height="28" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-opacity=".55"/><text class="c" x="67" y="215">Power BI</text>
-<rect x="114.8" y="196" width="117" height="28" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-opacity=".55"/><text class="c" x="173" y="215">MS SQL Server</text>
-<rect x="239.6" y="196" width="41" height="28" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-opacity=".55"/><text class="c" x="260" y="215">DAX</text>
-<text class="m" x="28" y="256" fill="#64748b">// view repo</text>
-<text class="m" x="572" y="256" fill="#fbbf24" text-anchor="end">→</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Pizza Sales BI: Revenue, best sellers and trends by month, week and day. Built with Power BI, SQL Server, DAX.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient><radialGradient id="h" cx=".85" cy=".2" r=".8"><stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient><style>.d{font:15px 'Segoe UI',Inter,Arial,sans-serif;fill:#94a3b8}.c{font:600 12px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.b{font:600 12px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}</style></defs>
+<rect width="600" height="260" rx="20" fill="#0b1022"/><rect width="600" height="260" rx="20" fill="url(#h)"/>
+<rect x=".75" y=".75" width="598.5" height="258.5" rx="19.5" fill="none" stroke="url(#g)" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="30" y="30" width="89" height="24" rx="12" fill="url(#g)" fill-opacity=".18"/><text x="41" y="46" style="font:700 11px 'JetBrains Mono',Consolas,monospace;letter-spacing:1.5px" fill="#fbbf24">DATA · BI</text>
+<text x="30" y="96" style="font:700 25px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Pizza Sales BI</text>
+<text class="d" x="30" y="128">Revenue, best sellers and trends</text><text class="d" x="30" y="150">by month, week and day.</text>
+<rect x="30" y="190" width="76" height="28" rx="14" fill="#151c33"/><text class="c" x="68" y="208">Power BI</text>
+<rect x="114" y="190" width="90" height="28" rx="14" fill="#151c33"/><text class="c" x="159" y="208">SQL Server</text>
+<rect x="212" y="190" width="41" height="28" rx="14" fill="#151c33"/><text class="c" x="233" y="208">DAX</text>
+<g transform="translate(364,30)"><path d="M18 168H206" stroke="#334155"/><rect x="24" y="120" width="20" height="48" rx="4" fill="#fbbf24" fill-opacity="0.35"/><rect x="54" y="94" width="20" height="74" rx="4" fill="#fbbf24" fill-opacity="0.46"/><rect x="84" y="108" width="20" height="60" rx="4" fill="#fbbf24" fill-opacity="0.57"/><rect x="114" y="72" width="20" height="96" rx="4" fill="#fbbf24" fill-opacity="0.68"/><rect x="144" y="86" width="20" height="82" rx="4" fill="#fbbf24" fill-opacity="0.79"/><rect x="174" y="56" width="20" height="112" rx="4" fill="#fbbf24" fill-opacity="0.90"/><circle cx="48" cy="48" r="20" fill="none" stroke="#1e293b" stroke-width="8"/><circle cx="48" cy="48" r="20" fill="none" stroke="#fbbf24" stroke-width="8" stroke-dasharray="80 126" transform="rotate(-90 48 48)"/></g>
 </svg>

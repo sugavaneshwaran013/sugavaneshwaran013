@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Fitness Tracking App: Log workouts and follow progress on charts and a calendar view.">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#151030"/></linearGradient><style>.d{font:16px 'Segoe UI',Inter,Arial,sans-serif;fill:#cbd5e1}.c{font:13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.m{font:12px 'JetBrains Mono',Consolas,monospace}</style></defs>
-<rect x="1" y="1" width="598" height="278" rx="16" fill="url(#b)" stroke="#a78bfa" stroke-opacity=".5"/>
-<rect x="1" y="1" width="598" height="5" rx="2.5" fill="#a78bfa"/>
-<text class="m" x="28" y="42" fill="#a78bfa" letter-spacing="2">FULL-STACK</text>
-<text x="28" y="80" style="font:700 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Fitness Tracking App</text>
-<text class="d" x="28" y="116">Log workouts and follow progress on charts</text>
-<text class="d" x="28" y="140">and a calendar view.</text>
-<rect x="28.0" y="196" width="56" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="56" y="215">React</text>
-<rect x="92.0" y="196" width="56" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="120" y="215">Redux</text>
-<rect x="156.0" y="196" width="79" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="195" y="215">Chart.js</text>
-<rect x="242.8" y="196" width="102" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="294" y="215">Spring Boot</text>
-<text class="m" x="28" y="256" fill="#64748b">// view repo</text>
-<text class="m" x="572" y="256" fill="#a78bfa" text-anchor="end">→</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Fitness Tracker: Log workouts and watch progress on charts and a calendar. Built with React, Redux, Chart.js, Spring.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/></linearGradient><radialGradient id="h" cx=".85" cy=".2" r=".8"><stop offset="0" stop-color="#a78bfa" stop-opacity=".22"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient><style>.d{font:15px 'Segoe UI',Inter,Arial,sans-serif;fill:#94a3b8}.c{font:600 12px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.b{font:600 12px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}</style></defs>
+<rect width="600" height="260" rx="20" fill="#0b1022"/><rect width="600" height="260" rx="20" fill="url(#h)"/>
+<rect x=".75" y=".75" width="598.5" height="258.5" rx="19.5" fill="none" stroke="url(#g)" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="30" y="30" width="96" height="24" rx="12" fill="url(#g)" fill-opacity=".18"/><text x="41" y="46" style="font:700 11px 'JetBrains Mono',Consolas,monospace;letter-spacing:1.5px" fill="#a78bfa">FULL-STACK</text>
+<text x="30" y="96" style="font:700 25px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Fitness Tracker</text>
+<text class="d" x="30" y="128">Log workouts and watch progress</text><text class="d" x="30" y="150">on charts and a calendar.</text>
+<rect x="30" y="190" width="55" height="28" rx="14" fill="#151c33"/><text class="c" x="58" y="208">React</text>
+<rect x="93" y="190" width="55" height="28" rx="14" fill="#151c33"/><text class="c" x="121" y="208">Redux</text>
+<rect x="156" y="190" width="76" height="28" rx="14" fill="#151c33"/><text class="c" x="194" y="208">Chart.js</text>
+<rect x="240" y="190" width="62" height="28" rx="14" fill="#151c33"/><text class="c" x="271" y="208">Spring</text>
+<g transform="translate(364,30)"><path d="M20 150 L52 120 L84 132 L116 92 L148 100 L180 58 L204 46 L204 170 L20 170 Z" fill="#a78bfa" fill-opacity=".15"/><path d="M20 150 L52 120 L84 132 L116 92 L148 100 L180 58 L204 46" fill="none" stroke="#a78bfa" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="52" cy="120" r="4" fill="#0b1022" stroke="#a78bfa" stroke-width="2.5"/><circle cx="84" cy="132" r="4" fill="#0b1022" stroke="#a78bfa" stroke-width="2.5"/><circle cx="116" cy="92" r="4" fill="#0b1022" stroke="#a78bfa" stroke-width="2.5"/><circle cx="148" cy="100" r="4" fill="#0b1022" stroke="#a78bfa" stroke-width="2.5"/><circle cx="180" cy="58" r="4" fill="#0b1022" stroke="#a78bfa" stroke-width="2.5"/><path d="M20 170H204" stroke="#334155"/></g>
 </svg>
