@@ -36,7 +36,7 @@
   </g>
 
   <!-- right: code card -->
-  <g transform="translate(800,58)" class="rise d2">
+  <g transform="translate(800,58)"><g class="rise d2">
     <rect width="340" height="224" rx="12" fill="#0f172a" stroke="#1e293b"/>
     <circle cx="22" cy="22" r="6" fill="#f87171"/>
     <circle cx="42" cy="22" r="6" fill="#fbbf24"/>
@@ -50,5 +50,5 @@
       <text x="40" y="172"><tspan fill="#38bdf8">cache</tspan><tspan fill="#94a3b8">:    </tspan><tspan fill="#86efac">"Redis"</tspan><tspan fill="#94a3b8">,</tspan></text>
       <text x="22" y="200" fill="#f8fafc">};</text>
     </g>
-  </g>
+  </g></g>
 </svg>
