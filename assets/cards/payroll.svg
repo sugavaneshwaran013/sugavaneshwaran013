@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Employee Payroll System: Console app for employee records, daily attendance and payroll from days present.">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#151030"/></linearGradient><style>.d{font:16px 'Segoe UI',Inter,Arial,sans-serif;fill:#cbd5e1}.c{font:13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.m{font:12px 'JetBrains Mono',Consolas,monospace}</style></defs>
+<rect x="1" y="1" width="598" height="278" rx="16" fill="url(#b)" stroke="#34d399" stroke-opacity=".5"/>
+<rect x="1" y="1" width="598" height="5" rx="2.5" fill="#34d399"/>
+<text class="m" x="28" y="42" fill="#34d399" letter-spacing="2">JAVA · DATABASE</text>
+<text x="28" y="80" style="font:700 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Employee Payroll System</text>
+<text class="d" x="28" y="116">Console app for employee records, daily</text>
+<text class="d" x="28" y="140">attendance and payroll from days present.</text>
+<rect x="28.0" y="196" width="48" height="28" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity=".55"/><text class="c" x="52" y="215">Java</text>
+<rect x="84.4" y="196" width="56" height="28" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity=".55"/><text class="c" x="112" y="215">MySQL</text>
+<rect x="148.4" y="196" width="48" height="28" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity=".55"/><text class="c" x="173" y="215">JDBC</text>
+<text class="m" x="28" y="256" fill="#64748b">// view repo</text>
+<text class="m" x="572" y="256" fill="#34d399" text-anchor="end">→</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Let's build with AI: Interested in LLM products, RAG and agents. Reach out on LinkedIn or by email.">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#151030"/></linearGradient><style>.d{font:16px 'Segoe UI',Inter,Arial,sans-serif;fill:#cbd5e1}.c{font:13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.m{font:12px 'JetBrains Mono',Consolas,monospace}</style></defs>
+<rect x="1" y="1" width="598" height="278" rx="16" fill="url(#b)" stroke="#e2e8f0" stroke-opacity=".5"/>
+<rect x="1" y="1" width="598" height="5" rx="2.5" fill="#e2e8f0"/>
+<text class="m" x="28" y="42" fill="#e2e8f0" letter-spacing="2">OPEN TO CONNECT</text>
+<text x="28" y="80" style="font:700 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Let's build with AI</text>
+<text class="d" x="28" y="116">Interested in LLM products, RAG and agents.</text>
+<text class="d" x="28" y="140">Reach out on LinkedIn or by email.</text>
+<rect x="28.0" y="196" width="79" height="28" rx="14" fill="#0f172a" stroke="#e2e8f0" stroke-opacity=".55"/><text class="c" x="67" y="215">LinkedIn</text>
+<rect x="114.8" y="196" width="223" height="28" rx="14" fill="#0f172a" stroke="#e2e8f0" stroke-opacity=".55"/><text class="c" x="226" y="215">sugavaneshwaran03@gmail.com</text>
+<text class="m" x="28" y="256" fill="#64748b">// say hi</text>
+<text class="m" x="572" y="256" fill="#e2e8f0" text-anchor="end">→</text>
+</svg>

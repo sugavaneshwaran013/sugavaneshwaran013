@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Fitness Tracking App: Log workouts and follow progress on charts and a calendar view.">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#151030"/></linearGradient><style>.d{font:16px 'Segoe UI',Inter,Arial,sans-serif;fill:#cbd5e1}.c{font:13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.m{font:12px 'JetBrains Mono',Consolas,monospace}</style></defs>
+<rect x="1" y="1" width="598" height="278" rx="16" fill="url(#b)" stroke="#a78bfa" stroke-opacity=".5"/>
+<rect x="1" y="1" width="598" height="5" rx="2.5" fill="#a78bfa"/>
+<text class="m" x="28" y="42" fill="#a78bfa" letter-spacing="2">FULL-STACK</text>
+<text x="28" y="80" style="font:700 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Fitness Tracking App</text>
+<text class="d" x="28" y="116">Log workouts and follow progress on charts</text>
+<text class="d" x="28" y="140">and a calendar view.</text>
+<rect x="28.0" y="196" width="56" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="56" y="215">React</text>
+<rect x="92.0" y="196" width="56" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="120" y="215">Redux</text>
+<rect x="156.0" y="196" width="79" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="195" y="215">Chart.js</text>
+<rect x="242.8" y="196" width="102" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".55"/><text class="c" x="294" y="215">Spring Boot</text>
+<text class="m" x="28" y="256" fill="#64748b">// view repo</text>
+<text class="m" x="572" y="256" fill="#a78bfa" text-anchor="end">→</text>
+</svg>

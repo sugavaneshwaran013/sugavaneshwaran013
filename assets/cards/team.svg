@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Team Management App: Assign tasks, track progress and balance team workload, with Redis caching on hot data to keep the dashboard fast.">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#151030"/></linearGradient><style>.d{font:16px 'Segoe UI',Inter,Arial,sans-serif;fill:#cbd5e1}.c{font:13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}.m{font:12px 'JetBrains Mono',Consolas,monospace}</style></defs>
+<rect x="1" y="1" width="598" height="278" rx="16" fill="url(#b)" stroke="#22d3ee" stroke-opacity=".5"/>
+<rect x="1" y="1" width="598" height="5" rx="2.5" fill="#22d3ee"/>
+<text class="m" x="28" y="42" fill="#22d3ee" letter-spacing="2">FULL-STACK · CACHING</text>
+<text x="28" y="80" style="font:700 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#f8fafc">Team Management App</text>
+<text class="d" x="28" y="116">Assign tasks, track progress and balance team</text>
+<text class="d" x="28" y="140">workload, with Redis caching on hot data to</text>
+<text class="d" x="28" y="164">keep the dashboard fast.</text>
+<rect x="28.0" y="196" width="79" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".55"/><text class="c" x="67" y="215">React.js</text>
+<rect x="114.8" y="196" width="71" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".55"/><text class="c" x="150" y="215">Fastify</text>
+<rect x="194.0" y="196" width="41" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".55"/><text class="c" x="214" y="215">SQL</text>
+<rect x="242.8" y="196" width="56" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".55"/><text class="c" x="271" y="215">Redis</text>
+<rect x="306.8" y="196" width="86" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".55"/><text class="c" x="350" y="215">REST APIs</text>
+<text class="m" x="28" y="256" fill="#64748b">// featured build</text>
+<text class="m" x="572" y="256" fill="#22d3ee" text-anchor="end">→</text>
+</svg>
